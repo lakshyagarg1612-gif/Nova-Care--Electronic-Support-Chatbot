@@ -1,0 +1,24 @@
+NovaSound Wireless Headphones - Quick Manual
+
+Model: NS-500
+
+Pairing
+1. Hold the power button for 3 seconds.
+2. The LED flashes blue and red when pairing mode starts.
+3. Open Bluetooth settings and select NovaSound NS-500.
+4. A solid blue light confirms connection.
+
+Reset
+Turn off the headphones. Hold Volume Up and Volume Down together for 8 seconds. The LED flashes purple twice. Remove the old Bluetooth record from the phone and pair again.
+
+Charging
+Use a 5V/1A USB-C power source. A full charge normally takes about 2 hours. The red LED turns off when charging is complete.
+
+Common Problems
+- Not visible in Bluetooth: ensure pairing mode is active and reset the device.
+- Connected but no sound: select NS-500 as the audio output and increase device volume.
+- Microphone not working: allow microphone permission in the calling application.
+- One side has no sound: reset the headphones and test with another device.
+
+Safety
+Stop using the product if it becomes unusually hot, emits smoke, or has a swollen battery. Do not charge a visibly damaged device. Contact support immediately.

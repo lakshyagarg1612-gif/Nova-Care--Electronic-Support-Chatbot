@@ -1,0 +1,31 @@
+NovaCare Electronics - Selected Resolved Support Tickets
+
+Ticket NC-1042
+Product: NovaSound NS-500
+Issue: Headphones connected to laptop but audio continued through laptop speakers.
+Resolution: The agent asked the customer to select NovaSound NS-500 as the operating-system audio output. The issue was resolved without replacement.
+
+Ticket NC-1088
+Product: HomeHub Mini
+Issue: Device could not find customer's Wi-Fi network.
+Resolution: The router was configured as 5 GHz-only. The customer enabled a 2.4 GHz network and completed setup.
+
+Ticket NC-1130
+Product: NovaWatch S2
+Issue: Notifications arrived several minutes late.
+Resolution: Notification access was already enabled. Disabling battery optimization for the NovaFit app fixed the delay.
+
+Ticket NC-1164
+Product: PowerMax 20K
+Issue: Power bank stopped charging after being dropped into water.
+Resolution: Liquid damage was excluded from warranty. The agent advised the customer to stop using the device and offered a paid replacement discount.
+
+Ticket NC-1211
+Product: AirPure Desk
+Issue: Customer reported a burning smell during operation.
+Resolution: The agent instructed the customer to unplug the device immediately, avoid further testing, and escalated the case to the safety team. A replacement was approved after inspection.
+
+Ticket NC-1275
+Product: NovaSound NS-500
+Issue: Customer requested a return 20 days after delivery because they changed their mind.
+Resolution: The request was outside the 15-day standard return window and was declined. Warranty support remained available for defects.

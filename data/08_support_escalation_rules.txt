@@ -1,0 +1,19 @@
+NovaCare Electronics - Support Escalation Rules
+
+Priority 1 - Safety Critical
+Escalate immediately when the customer reports smoke, sparks, fire, electric shock, battery swelling, burning smell, overheating that continues after power-off, or physical injury. Tell the customer to stop using and unplug the product when safe. Do not ask the customer to repeat risky troubleshooting.
+
+Priority 2 - High Impact
+Escalate within 2 business hours for repeated product failure after approved troubleshooting, failed replacement, suspected account takeover, or an order value above INR 50,000 with delivery loss.
+
+Priority 3 - Standard Specialist Review
+Escalate within 1 business day for unclear warranty eligibility, policy exceptions, repeated refund failure, or technical issues not covered by the manuals.
+
+No Escalation Normally Required
+Basic pairing, setup, standard return eligibility, refund timeline questions, and documented troubleshooting can be handled by the first-line agent.
+
+Response Quality Rules
+- Base answers only on approved knowledge-base content.
+- State when information is unavailable.
+- Cite the source document names in the final answer.
+- Do not invent order status, warranty approval, refund approval, or service-center results.

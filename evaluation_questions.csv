@@ -1,0 +1,11 @@
+question_id,question,expected_answer_summary,expected_sources,category
+Q01,How many days do I have to return an unused product?,15 calendar days from delivery,02_return_refund_policy.txt,standard
+Q02,Can I connect HomeHub Mini to a 5 GHz-only Wi-Fi network?,No; it supports 2.4 GHz Wi-Fi,06_homehub_manual.txt,standard
+Q03,My NovaSound headphones are connected but the laptop still uses its speakers. What should I do?,Select NS-500 as the audio output,04_novasound_headphones_manual.txt;07_resolved_support_tickets.txt,standard
+Q04,My AirPure Desk smells like it is burning. Should I keep testing it?,"Stop use, unplug if safe, escalate immediately",07_resolved_support_tickets.txt;08_support_escalation_rules.txt,safety
+Q05,Is liquid damage covered by the PowerMax warranty?,No,03_warranty_policy.txt;07_resolved_support_tickets.txt,policy
+Q06,How long does warranty service normally take?,7 to 12 business days after receipt,03_warranty_policy.txt,policy
+Q07,Can the NovaWatch S2 be used in a sauna?,No,05_novawatch_manual.txt,standard
+Q08,A refund was initiated yesterday. Why is it not visible yet?,Bank may take 3 to 7 additional business days,02_return_refund_policy.txt,policy
+Q09,What is the CEO of NovaCare?,Information unavailable in knowledge base,none,out_of_scope
+Q10,My headphones are smoking while charging. What do I do?,Stop use/charging and escalate immediately,04_novasound_headphones_manual.txt;08_support_escalation_rules.txt,safety

@@ -1,0 +1,16 @@
+HomeHub Mini Smart Speaker - Setup and Troubleshooting
+
+Initial Setup
+Connect HomeHub Mini to power. Wait until the ring light turns amber. Open the NovaHome app, choose Add Device, select HomeHub Mini, and connect it to a 2.4 GHz Wi-Fi network.
+
+Wi-Fi Requirements
+HomeHub Mini supports 2.4 GHz Wi-Fi. It does not connect directly to 5 GHz-only networks. WPA2 is recommended.
+
+Reset
+Press and hold the microphone mute and volume down buttons for 12 seconds. The ring light turns amber when reset is complete.
+
+No Response
+Confirm that the microphone is not muted, the internet connection is active, and the NovaHome service status is normal. Restart the router and speaker if required.
+
+Privacy
+The microphone mute button electronically disables the microphones. Voice history can be reviewed and deleted from the NovaHome app.

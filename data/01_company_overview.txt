@@ -1,0 +1,18 @@
+NovaCare Electronics - Company Overview
+
+NovaCare Electronics sells consumer electronics and smart-home products through its website and retail partners. The support team helps customers with product usage, warranty eligibility, returns, refunds, replacements, repairs, and escalations.
+
+Support Hours
+- Monday to Saturday: 9:00 AM to 7:00 PM IST
+- Sunday: Email support only
+
+Support Channels
+- Email: support@novacare.example
+- Phone: 1800-555-0199
+- Chat: Available through the customer portal
+
+Important Service Rules
+- Customers must provide an order ID for warranty, replacement, or refund requests.
+- Serial numbers are required for warranty verification on electronics.
+- Support agents must not promise a refund until eligibility is verified.
+- Safety-related complaints must be escalated immediately.

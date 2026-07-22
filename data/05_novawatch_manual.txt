@@ -1,0 +1,19 @@
+NovaWatch S2 Smartwatch - User Guide
+
+Setup
+Charge the watch to at least 30 percent. Install the NovaFit mobile app, create an account, enable Bluetooth, and choose Add Device > NovaWatch S2.
+
+Notifications
+Notification access must be enabled in the phone settings. Battery optimization should be disabled for the NovaFit app if notifications arrive late.
+
+Health Data
+The watch provides general wellness estimates and is not a medical device. Heart-rate, sleep, and blood-oxygen readings should not be used for diagnosis or emergency decisions.
+
+Factory Reset
+On the watch, open Settings > System > Reset. A reset removes locally stored settings and disconnects the paired phone.
+
+Water Resistance
+The watch is rated 5 ATM for shallow-water activities. It is not intended for scuba diving, high-pressure water jets, hot showers, steam rooms, or saunas.
+
+Charging Issue
+Clean the charging contacts with a dry soft cloth, align the magnetic charger, use a standard 5V adapter, and restart the watch. Do not use the charger if the cable is damaged.
